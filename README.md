@@ -16,7 +16,7 @@ A lightweight, high-performance Spigot/Paper 1.8 knockback management plugin des
 
 ---
 
-<img src="https://raw.githubusercontent.com/Iwahukkit/Iwahu-s-Knockback-Changer/refs/heads/main/features.png" width="400">
+## Features
 
 - **Zero Relog Advantage:** Operates via instant vector manipulation without relying on custom proxy or core hacks.
 - **Customizable Presets:** Ready-to-use configurations modeled after popular PvP networks.
@@ -24,7 +24,7 @@ A lightweight, high-performance Spigot/Paper 1.8 knockback management plugin des
 
 ---
 
-<img src="https://raw.githubusercontent.com/Iwahukkit/Iwahu-s-Knockback-Changer/refs/heads/main/preset.png" width="400">
+## Presets
 
 The `config.yml` includes pre-configured settings inspired by legendary practice networks:
 
@@ -38,7 +38,7 @@ The `config.yml` includes pre-configured settings inspired by legendary practice
 
 ---
 
-<img src="https://raw.githubusercontent.com/Iwahukkit/Iwahu-s-Knockback-Changer/refs/heads/main/installation.png" width="400">
+## Installation
 
 - Download the latest .jar release or build the project using Maven.
 
@@ -47,3 +47,6 @@ The `config.yml` includes pre-configured settings inspired by legendary practice
 - Restart or reload your server.
 
 - Tweak the values in plugins/IwahuKnockback/config.yml to fit your combat style.
+
+## Notice of License Change
+We are not using AGPL 3.0 right now because It was too restrict for our plugin users.
